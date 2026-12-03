@@ -75,6 +75,7 @@
                     </p>
                     <Button icon="/asset/icons/blocks-blue.svg" kind="highlighted" href={externalLinks.editor}>
                     <!-- TODO: This should *probably* change depending on dark/light mode -Hazel -->
+                     <!-- Hazel 2 electric boogaloo: I know it doesn't change in the old home, because they share SvelteUI... but cmon :) -->
                         <LocalizedString
                             text="Try it out"
                             key="home.tryout"

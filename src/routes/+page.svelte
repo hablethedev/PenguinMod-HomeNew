@@ -74,6 +74,7 @@
                         />
                     </p>
                     <Button icon="/asset/icons/blocks-blue.svg" kind="highlighted" href={externalLinks.editor}>
+                    <!-- TODO: This should *probably* change depending on dark/light mode -Hazel -->
                         <LocalizedString
                             text="Try it out"
                             key="home.tryout"
